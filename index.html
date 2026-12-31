@@ -23,9 +23,9 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0}
-html{--bg:#101312;--ink:#FFE9DC;--mt:#9A9F9B;--ln:#2A2F2D;--gr:#5BE39A;--h2:#A89C94;--gt:#5BE39A;background:var(--bg);color-scheme:dark;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{--bg:#101312;--ink:#FFE9DC;--mt:#9A9F9B;--ln:#2A2F2D;--gr:#5BE39A;--h2:#A89C94;background:var(--bg);color-scheme:dark;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{background:var(--bg);color:var(--ink);font-family:Archivo,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-html.light{--bg:#FAFAF8;--ink:#0E0E0E;--mt:#666;--ln:#E2E1DC;--gr:#0B8A4E;--h2:#6E6E6E;--gt:#07693B;color-scheme:light}
+html.light{--bg:#FAFAF8;--ink:#0E0E0E;--mt:#666;--ln:#E2E1DC;--gr:#0B8A4E;--h2:#6E6E6E;color-scheme:light}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gr);outline-offset:4px}
 .mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt)}
@@ -51,17 +51,18 @@ html.light .tile{background:#fff}
 .ct{font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--mt)}
 .nm{font-weight:800;font-size:32px;line-height:1;letter-spacing:-.02em}
 .ds{font-size:15px;line-height:1.5;color:var(--mt)}
-.bt{-webkit-tap-highlight-color:transparent;display:grid;place-items:center;position:relative;width:76px;height:32px;background:color-mix(in srgb,var(--gr) 18%,var(--bg));color:var(--gt);border-radius:8px;font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .15s,color .15s}
+.bt{-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:center;gap:6px;position:relative;width:90px;height:32px;background:color-mix(in srgb,var(--ink) 13%,var(--bg));color:var(--ink);border-radius:8px;font-size:14px;font-weight:600;white-space:nowrap}
 .note{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;padding:8px 0}
 .me{color:var(--gr);text-decoration:underline dashed;text-decoration-color:color-mix(in srgb,var(--gr) 45%,transparent);text-decoration-thickness:1.5px;text-underline-offset:.2em;padding:8px 0}
 @media (hover:hover){
 #theme:hover{color:var(--gr)}
 .note:hover{color:var(--gr)}
-.bt:hover{background:var(--gr);color:var(--bg)}
+.bt:hover{transition:background-color .15s,color .15s;background:var(--ink);color:var(--bg)}
 .me:hover{text-decoration-color:var(--gr)}
 }
 .bt::after{content:"";position:absolute;inset:-7px}
-.bt:active{background:var(--gr);color:var(--bg)}
+.bt:active{background:var(--ink);color:var(--bg)}
+.bt svg{width:9px;height:9px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:640px){.nm{font-size:26px}.row{column-gap:16px;row-gap:8px}.tx{display:contents}.hd{grid-column:2;align-self:center;flex-direction:column;gap:5px}.bt{grid-column:3;grid-row:1}.ds{grid-column:2 / -1}}
 </style>
 </head>
@@ -84,13 +85,13 @@ html.light .tile{background:#fff}
 <span class="ic"><img src="assets/timing.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; display: block"></span>
 <span class="tx"><span class="hd"><span class="nm">timing.is</span></span>
 <span class="ds">An intuitive timeline that combines your events &amp; tasks — focus timers, tags, filters, and no login required.</span></span>
-<a class="bt" href="https://timing.is" aria-label="iOS: open timing.is">iOS</a>
+<a class="bt" href="https://timing.is" target="_blank" rel="noopener" aria-label="iOS: open timing.is (new tab)">iOS<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 <li><div class="row">
 <span class="ic"><img src="assets/staxx.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; display: block"></span>
 <span class="tx"><span class="hd"><span class="nm">Staxx.</span> <time class="ct" datetime="2026-03-01">Updated Mar 2026</time></span>
 <span class="ds">Currently in private TestFlight beta.</span></span>
-<a class="bt" href="https://testflight.apple.com/join/YuRbyH8u" aria-label="iOS: open Staxx.">iOS</a>
+<a class="bt" href="https://testflight.apple.com/join/YuRbyH8u" target="_blank" rel="noopener" aria-label="iOS: open Staxx. (new tab)">iOS<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 </ul>
 <h3 class="ct gp">Lifestyle</h3>
@@ -99,13 +100,13 @@ html.light .tile{background:#fff}
 <span class="ic"><img src="assets/bubbles.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; display: block"></span>
 <span class="tx"><span class="hd"><span class="nm">Bubbles</span> <time class="ct" datetime="2025-05-13">Updated May 2025</time></span>
 <span class="ds">A beautifully minimal space to record passing thoughts, ideas, and memories on one timestamped timeline.</span></span>
-<a class="bt" href="https://apps.apple.com/us/app/bubbles-remember-anything/id6744849672" aria-label="iOS: open Bubbles">iOS</a>
+<a class="bt" href="https://apps.apple.com/us/app/bubbles-remember-anything/id6744849672" target="_blank" rel="noopener" aria-label="iOS: open Bubbles (new tab)">iOS<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 <li><div class="row">
 <span class="ic"><img src="assets/knkt.svg" alt="" width="48" height="48" style="display: block"></span>
 <span class="tx"><span class="hd"><span class="nm">knkt</span> <time class="ct" datetime="2026-12-05">Updated Dec 2026</time></span>
 <span class="ds">Stay close to your people — track who you haven’t seen in a while, set how often to catch up, and see who’s due.</span></span>
-<a class="bt" href="https://knkt.up.railway.app/" aria-label="Web app: open knkt">Web app</a>
+<a class="bt" href="https://knkt.up.railway.app/" target="_blank" rel="noopener" aria-label="Web app: open knkt (new tab)">Web app<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 </ul>
 <h3 class="ct gp">Learning</h3>
@@ -114,13 +115,13 @@ html.light .tile{background:#fff}
 <span class="ic tile"><span aria-hidden="true" style="font-size: 27px; line-height: 1">⚽</span></span>
 <span class="tx"><span class="hd"><span class="nm">LittleFooties</span> <time class="ct" datetime="2026-06-19">Updated Jun 2026</time></span>
 <span class="ds">Bite-sized soccer drills for kids 6–10, graded from first touches to team tactics.</span></span>
-<a class="bt" href="https://littlefooties.selfish.tools/" aria-label="Web app: open LittleFooties">Web app</a>
+<a class="bt" href="https://littlefooties.selfish.tools/" target="_blank" rel="noopener" aria-label="Web app: open LittleFooties (new tab)">Web app<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 <li><div class="row">
 <span class="ic tile"><svg viewBox="0 0 40 40" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="16" cy="27" r="8"></circle><circle cx="22" cy="17" r="5.5"></circle><path d="M25 13L33 3"></path><path d="M33 3L37 1M33 3L36 6"></path><circle cx="15" cy="25" r="2" fill="currentColor" stroke="none"></circle></svg></span>
 <span class="tx"><span class="hd"><span class="nm">Guitarfish</span> <time class="ct" datetime="2026-12-29">Updated Dec 2026</time></span>
 <span class="ds">Learn guitar theory through interactive lessons and gamified quizzes — visualize it all on a real fretboard.</span></span>
-<a class="bt" href="https://guitarfish.selfish.tools/" aria-label="Web app: open Guitarfish">Web app</a>
+<a class="bt" href="https://guitarfish.selfish.tools/" target="_blank" rel="noopener" aria-label="Web app: open Guitarfish (new tab)">Web app<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 </ul>
 <h3 class="ct gp">Games</h3>
@@ -129,7 +130,7 @@ html.light .tile{background:#fff}
 <span class="ic tile"><svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path d="M20 20 20 4A16 16 0 0 1 33.86 28Z" fill="#FF006E"></path><path d="M20 20 33.86 28A16 16 0 0 1 6.14 28Z" fill="#00F5FF"></path><path d="M20 20 6.14 28A16 16 0 0 1 20 4Z" fill="#FFBE0B"></path></svg></span>
 <span class="tx"><span class="hd"><span class="nm">vibeRATER</span> <time class="ct" datetime="2026-12-30">Updated Dec 2026</time></span>
 <span class="ds">Collaborative party DJ — everyone votes on the queue in real time, powered by the Spotify API.</span></span>
-<a class="bt" href="https://viber.up.railway.app/" aria-label="Web app: open vibeRATER">Web app</a>
+<a class="bt" href="https://viber.up.railway.app/" target="_blank" rel="noopener" aria-label="Web app: open vibeRATER (new tab)">Web app<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
 </div></li>
 </ul>
 </section>
