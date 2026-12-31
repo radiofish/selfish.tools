@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>selfish.tools</title>
+<meta name="description" content="Apps I made for myself. You can use them too.">
+<meta property="og:title" content="selfish.tools">
+<meta property="og:description" content="Apps I made for myself. You can use them too.">
+<meta property="og:url" content="https://selfish.tools/">
+<link rel="canonical" href="https://selfish.tools/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/caprasimo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.className='light'}catch(e){}</script>
+<style>
+@font-face{font-family:"Archivo";font-weight:400 800;font-display:swap;src:url(assets/fonts/archivo-var-latin.woff2) format("woff2")}
+@font-face{font-family:"Caprasimo";font-weight:400;font-display:swap;src:url(assets/fonts/caprasimo-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(assets/fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;border-top:10px solid var(--ink);border-bottom:10px solid var(--ink)}
+body{--bg:#101312;--ink:#FFE9DC;--mt:#9A9F9B;--ln:#2A2F2D;--gr:#5BE39A;--h2:#A89C94;background:var(--bg);color:var(--ink);font-family:Archivo,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.light body{--bg:#FAFAF8;--ink:#0E0E0E;--mt:#666;--ln:#E2E1DC;--gr:#0B8A4E;--h2:#6E6E6E}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gr);outline-offset:4px}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt)}
+.two{display:grid;grid-template-columns:1fr 3.4fr;gap:24px}
+.wm{font-size:clamp(60px,18vw,230px)}
+.row{display:grid;grid-template-columns:48px minmax(0,1.25fr) minmax(0,1fr) 116px;column-gap:28px;align-items:center;padding:26px 0;border-top:1px solid var(--ln)}
+.nm{font-weight:800;font-size:clamp(34px,4.6vw,58px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
+.ds{font-size:15px;line-height:1.5;color:var(--mt)}
+.tg{display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt);white-space:nowrap}
+.go{color:var(--ink)}
+.row:hover .nm,.row:hover .go,.big:hover{color:var(--gr)}
+@media (max-width:760px){.two{grid-template-columns:1fr;gap:12px}.wm{font-size:18.6vw}.nm{font-size:min(34px,8.6vw)}.row{grid-template-columns:48px minmax(0,1fr);gap:14px 16px;padding:22px 0}.ds,.tg{grid-column:1 / -1}.tg{flex-direction:row;justify-content:space-between}.clk{display:none}}
+</style>
+</head>
+<body>
+<div style="width: min(100%, 1184px); margin: 0 auto; padding: 0 clamp(20px, 4vw, 52px)">
+<header class="mono" style="display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid var(--ln)">
+<a href="https://faridhosseini.com" style="color: var(--ink); font-weight: 500; padding: 14px 0">Farid H.</a>
+<span style="display: flex; align-items: center; gap: 18px"><span class="clk">SF [ <span id="clock">—</span> ]</span><button type="button" id="theme" style="font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; min-height: 44px; cursor: pointer">[ Light ]</button></span>
+</header>
+<main>
+<h1 class="wm" aria-label="selfish.tools" style="margin: 0; padding: clamp(64px, 9vw, 116px) 0 clamp(48px, 6vw, 80px); font-family: Caprasimo, Georgia, serif; font-weight: 400; line-height: 1; white-space: nowrap; display: flex; align-items: baseline"><span style="letter-spacing: -0.021em">self<span style="color: var(--gr)">ish</span></span><span aria-hidden="true" style="flex: none; width: 0.141em; height: 0.141em; border-radius: 0.028em; background: var(--gr); margin-left: 0.07em"></span><span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 0.408em; letter-spacing: -0.034em; margin-left: 0.17em">tools</span></h1>
+<section class="two" style="padding-bottom: clamp(56px, 7vw, 88px)">
+<span class="mono" style="padding-top: 8px">[ About ]</span>
+<p style="margin: 0; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.3; font-weight: 500; letter-spacing: -0.01em; text-wrap: pretty">Apps I made for myself. <span style="color: var(--h2)">You can use them too.</span></p>
+</section>
+<section>
+<h2 class="mono" style="margin: 0 0 18px; font-weight: 400">[ Tools ]</h2>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--ln)">
+<li><a class="row" href="https://timing.is">
+<span class="ic"><img src="assets/timing.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; border-radius: 11px; display: block"></span>
+<span class="nm">Timing</span>
+<span class="ds">An intuitive timeline that combines your events &amp; tasks — focus timers, tags, filters, and no login required.</span>
+<span class="tg"><span>[ iOS ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://apps.apple.com/us/app/bubbles-remember-anything/id6744849672">
+<span class="ic"><img src="assets/bubbles.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; border-radius: 11px; display: block"></span>
+<span class="nm">Bubbles</span>
+<span class="ds">A beautifully minimal space to record passing thoughts, ideas, and memories on one timestamped timeline.</span>
+<span class="tg"><span>[ iOS ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://testflight.apple.com/join/YuRbyH8u">
+<span class="ic"><img src="assets/staxx.jpg" alt="" width="48" height="48" style="width: 48px; height: 48px; border-radius: 11px; display: block"></span>
+<span class="nm">Staxx</span>
+<span class="ds">Currently in private TestFlight beta.</span>
+<span class="tg"><span>[ iOS · Beta ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://knkt.up.railway.app/">
+<span class="ic"><img src="assets/knkt.svg" alt="" width="48" height="48" style="display: block"></span>
+<span class="nm">knkt</span>
+<span class="ds">Stay close to your people — track who you haven’t seen in a while, set how often to catch up, and see who’s due.</span>
+<span class="tg"><span>[ Web ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://littlefooties.selfish.tools/">
+<span class="ic"><span aria-hidden="true" style="font-size: 40px; line-height: 48px; display: block; text-align: center">⚽</span></span>
+<span class="nm">Littlefooties</span>
+<span class="ds">Bite-sized soccer drills for kids 6–10, graded from first touches to team tactics.</span>
+<span class="tg"><span>[ Web ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://guitarfish.selfish.tools/">
+<span class="ic"><svg viewBox="0 0 40 40" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="16" cy="27" r="8"></circle><circle cx="22" cy="17" r="5.5"></circle><path d="M25 13L33 3"></path><path d="M33 3L37 1M33 3L36 6"></path><circle cx="15" cy="25" r="2" fill="currentColor" stroke="none"></circle></svg></span>
+<span class="nm">Guitarfish</span>
+<span class="ds">Learn guitar theory through interactive lessons and gamified quizzes — visualize it all on a real fretboard.</span>
+<span class="tg"><span>[ Web ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+<li><a class="row" href="https://viber.up.railway.app/">
+<span class="ic"><svg viewBox="0 0 40 40" width="48" height="48" aria-hidden="true"><path d="M20 20 20 4A16 16 0 0 1 33.86 28Z" fill="#FF006E"></path><path d="M20 20 33.86 28A16 16 0 0 1 6.14 28Z" fill="#00F5FF"></path><path d="M20 20 6.14 28A16 16 0 0 1 20 4Z" fill="#FFBE0B"></path></svg></span>
+<span class="nm">Vibe Rater</span>
+<span class="ds">Collaborative party DJ — everyone votes on the queue in real time, powered by the Spotify API.</span>
+<span class="tg"><span>[ Web ]</span><span class="go">Visit ↗</span></span>
+</a></li>
+</ul>
+</section>
+<section class="two" style="padding: clamp(56px, 8vw, 96px) 0">
+<span class="mono" style="padding-top: 10px">[ Made by ]</span>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-weight: 800; font-size: clamp(42px, 6vw, 74px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase"><a class="big" href="https://faridhosseini.com">Farid H.</a><a class="big" href="mailto:hello@faridhosseini.com">Email</a></div>
+</section>
+</main>
+<footer class="mono" style="display: flex; justify-content: space-between; padding: 18px 0; border-top: 1px solid var(--ln)"><span>Farid H. ’26</span><span>San Francisco</span></footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme'), clock=document.getElementById('clock');
+  function label(){ btn.textContent=root.classList.contains('light')?'[ Dark ]':'[ Light ]'; }
+  btn.addEventListener('click',function(){
+    var light=root.classList.toggle('light');
+    try{ localStorage.setItem('theme',light?'light':'dark'); }catch(e){}
+    label();
+  });
+  label();
+  function tick(){ clock.textContent=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'}).format(new Date()); }
+  tick(); setInterval(tick,10000);
+})();
+</script>
+</body>
+</html>
