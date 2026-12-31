@@ -51,7 +51,7 @@ html.light .tile{background:#fff}
 .ct{font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--mt)}
 .nm{font-weight:800;font-size:32px;line-height:1;letter-spacing:-.02em}
 .ds{font-size:15px;line-height:1.5;color:var(--mt)}
-.bt{-webkit-tap-highlight-color:transparent;display:grid;place-items:center;width:96px;height:44px;border:1.5px solid var(--bd);border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;transition:background-color .15s,border-color .15s,color .15s}
+.bt{-webkit-tap-highlight-color:transparent;display:grid;place-items:center;position:relative;width:76px;height:32px;border:1.5px solid var(--bd);border-radius:8px;font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .15s,border-color .15s,color .15s}
 .note{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;padding:8px 0}
 .me{color:var(--gr);text-decoration:underline dashed;text-decoration-color:color-mix(in srgb,var(--gr) 45%,transparent);text-decoration-thickness:1.5px;text-underline-offset:.2em;padding:8px 0}
 @media (hover:hover){
@@ -60,8 +60,9 @@ html.light .tile{background:#fff}
 .bt:hover{background:var(--gr);border-color:var(--gr);color:var(--bg)}
 .me:hover{text-decoration-color:var(--gr)}
 }
+.bt::after{content:"";position:absolute;inset:-7px}
 .bt:active{background:var(--gr);border-color:var(--gr);color:var(--bg)}
-@media (max-width:640px){.nm{font-size:26px}.row{column-gap:16px;row-gap:8px}.tx{display:contents}.hd{grid-column:2;align-self:center;flex-direction:column;gap:5px}.bt{grid-column:3;grid-row:1;width:84px}.ds{grid-column:2 / -1}}
+@media (max-width:640px){.nm{font-size:26px}.row{column-gap:16px;row-gap:8px}.tx{display:contents}.hd{grid-column:2;align-self:center;flex-direction:column;gap:5px}.bt{grid-column:3;grid-row:1}.ds{grid-column:2 / -1}}
 </style>
 </head>
 <body>
