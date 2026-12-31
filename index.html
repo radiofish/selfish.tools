@@ -41,13 +41,15 @@ main{container-type:inline-size}
 .ds{font-size:15px;line-height:1.5;color:var(--mt)}
 .tg{display:flex;align-items:center;gap:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt);white-space:nowrap}
 .go{color:var(--ink)}
-.row:hover .nm,.row:hover .go,.big:hover{color:var(--gr)}
+.row:hover .nm,.row:hover .go,.note:hover{color:var(--gr)}
+.note{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;padding:10px 0}
 @media (max-width:760px){.nm{font-size:26px}.row{column-gap:16px;row-gap:12px;align-items:start}.tg{grid-column:2 / -1}}
 </style>
 </head>
 <body>
 <div style="width: min(100%, 1184px); margin: 0 auto; padding: 0 clamp(20px, 4vw, 52px)">
-<header style="display: flex; justify-content: flex-end; align-items: center; min-height: 52px; border-bottom: 1px solid var(--ln)">
+<header style="display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid var(--ln)">
+<span id="hi" style="font-size: 16px; line-height: 22px; color: var(--mt)">Hello, help yourself.</span>
 <button type="button" id="theme" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
 </header>
 <main>
@@ -102,9 +104,9 @@ main{container-type:inline-size}
 </a></li>
 </ul>
 </section>
-<section style="padding: clamp(48px, 6vw, 76px) 0; font-weight: 800; font-size: clamp(42px, 6vw, 74px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase"><a class="big" href="https://faridhosseini.com">Contact</a></section>
+<p style="margin: 0; padding: clamp(40px, 5vw, 60px) 0; font-size: 18px; line-height: 1.5; color: var(--mt)">Need a tool? <a class="note" href="https://faridhosseini.com">Send me a note</a></p>
 </main>
-<footer class="mono" style="display: flex; justify-content: center; padding: 18px 0; border-top: 1px solid var(--ln)"><span>San Francisco</span></footer>
+<footer class="mono" style="display: flex; justify-content: center; padding: 18px 0; border-top: 1px solid var(--ln)"><span style="text-align: center">Selfishly made in SF for personal needs</span></footer>
 </div>
 <script>
 (function(){
@@ -116,6 +118,8 @@ main{container-type:inline-size}
     label();
   });
   label();
+  var h=new Date().getHours();
+  document.getElementById('hi').textContent=(h<5?'Up late?':h<12?'Good morning,':h<18?'Good afternoon,':'Good evening,')+(h<5?' Help yourself.':' help yourself.');
 })();
 </script>
 </body>
