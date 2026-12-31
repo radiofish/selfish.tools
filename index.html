@@ -61,7 +61,7 @@ main{container-type:inline-size}
 <body>
 <div style="width: min(100%, 1184px); margin: 0 auto; padding: 0 clamp(20px, 4vw, 52px)">
 <header style="display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid var(--ln)">
-<span id="hi" style="font-size: 16px; line-height: 22px; color: var(--mt)">Oh, hello.</span>
+<span id="hi" style="font-size: 16px; line-height: 22px; color: var(--mt)">Oh, hello. Take a peek.</span>
 <button type="button" id="theme" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
 </header>
 <main>
@@ -142,7 +142,7 @@ main{container-type:inline-size}
   });
   label();
   var h=new Date().getHours();
-  document.getElementById('hi').textContent=h<5?'Oh, you’re up late.':'Oh, good '+(h<12?'morning.':h<18?'afternoon.':'evening.');
+  document.getElementById('hi').textContent=(h<5?'Oh, you’re up late':'Oh, good '+(h<12?'morning':h<18?'afternoon':'evening'))+'. Take a peek.';
 })();
 </script>
 </body>
