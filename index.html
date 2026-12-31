@@ -27,7 +27,6 @@ body{--bg:#101312;--ink:#FFE9DC;--mt:#9A9F9B;--ln:#2A2F2D;--gr:#5BE39A;--h2:#A89
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gr);outline-offset:4px}
 .mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt)}
-.two{display:grid;grid-template-columns:1fr 3.4fr;gap:24px}
 main{container-type:inline-size}
 .wm{font-size:min(230px,21.7cqw)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -43,7 +42,7 @@ main{container-type:inline-size}
 .tg{display:flex;align-items:center;gap:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mt);white-space:nowrap}
 .go{color:var(--ink)}
 .row:hover .nm,.row:hover .go,.big:hover{color:var(--gr)}
-@media (max-width:760px){.two{grid-template-columns:1fr;gap:12px}.nm{font-size:26px}.row{column-gap:16px;row-gap:12px;align-items:start}.tg{grid-column:2 / -1}}
+@media (max-width:760px){.nm{font-size:26px}.row{column-gap:16px;row-gap:12px;align-items:start}.tg{grid-column:2 / -1}}
 </style>
 </head>
 <body>
@@ -103,12 +102,9 @@ main{container-type:inline-size}
 </a></li>
 </ul>
 </section>
-<section class="two" style="padding: clamp(56px, 8vw, 96px) 0">
-<span class="mono" style="padding-top: 10px">[ Made by ]</span>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-weight: 800; font-size: clamp(42px, 6vw, 74px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase"><a class="big" href="https://faridhosseini.com">Farid H.</a><a class="big" href="mailto:hello@faridhosseini.com">Email</a></div>
-</section>
+<section style="padding: clamp(48px, 6vw, 76px) 0; font-weight: 800; font-size: clamp(42px, 6vw, 74px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase"><a class="big" href="https://faridhosseini.com">Contact</a></section>
 </main>
-<footer class="mono" style="display: flex; justify-content: space-between; padding: 18px 0; border-top: 1px solid var(--ln)"><span>Farid H. ’26</span><span>San Francisco</span></footer>
+<footer class="mono" style="display: flex; justify-content: center; padding: 18px 0; border-top: 1px solid var(--ln)"><span>San Francisco</span></footer>
 </div>
 <script>
 (function(){
